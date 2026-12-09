@@ -24,7 +24,7 @@ MODEL = 'eleven_v3'
 CHUNK_CHARS = 1200               # 1回の読み上げに渡す最大文字数（段落の切れ目で区切る）
 GAP = 0.6                        # 段落と段落のあいだに入れる無音（秒）
 TAG = re.compile(r'\[[^\]]*\]')
-RUBY = re.compile(r'([\u4e00-\u9fff々〇]+)\{([^}]*)\}')   # 漢字{よみ}
+RUBY = re.compile(r'([\u4e00-\u9fff々〇A-Za-z]+)\{([^}]*)\}')   # 漢字{よみ}
 
 
 def chunks(lines):

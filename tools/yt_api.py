@@ -23,7 +23,7 @@ API は search.list が1回100ユニット消費するので、--pages を上げ
 """
 import sys, os, json, time, argparse, urllib.request, urllib.parse, datetime, collections
 
-API = "https://www.googleapis.com/youtube/v3"
+API = "https://youtube.googleapis.com/youtube/v3"
 
 def load_key(args_key):
     if args_key:

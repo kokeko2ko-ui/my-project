@@ -157,7 +157,7 @@ def main():
     args = ap.parse_args()
     key = load_key(args.key)
     if not key:
-        sys.stderr.write("ローカルの鍵なし → www.googleapis.com のプロキシ注入(x-goog-api-key)に任せて実行します。\n")
+        sys.stderr.write("ローカルの鍵なし → youtube.googleapis.com のプロキシ注入(x-goog-api-key)で実行します。\n")
     {"search": cmd_search, "channel": cmd_channel, "videos": cmd_videos}[args.cmd](key, args)
 
 if __name__ == "__main__":

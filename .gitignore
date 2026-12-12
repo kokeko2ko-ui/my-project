@@ -4,3 +4,8 @@ node_modules/
 package-lock.json
 .claude/settings.local.json
 tools/.yt_api_key
+
+# Flow の出力と調査結果（動画は大きいのでコミットしない）
+tools/flow/out/
+tools/flow/probe_result.*
+tools/flow/node_modules/

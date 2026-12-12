@@ -1,0 +1,56 @@
+[
+  {
+    "no": 1,
+    "name": "フック：現代の焼き鳥",
+    "slug": "hook_modern",
+    "prompt": "A miniature diorama of a tiny Japanese izakaya counter at night. Four skewers of grilled chicken rest on a small charcoal grill; the coals pulse orange and a thin ribbon of smoke rises and drifts. A drop of fat falls and a small flame flares for an instant. Two tiny seated customers in dark clothes are silhouetted against the glow. A red paper lantern hangs above, unlit characters. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  },
+  {
+    "no": 2,
+    "name": "1960年の食卓",
+    "slug": "table_1960",
+    "prompt": "A miniature diorama of a modest 1960s Japanese room seen from above at a low angle. A low wooden table holds a bowl of white rice, a small dish of pickles, and a single thin slice of chicken on a plate by itself. Late afternoon light falls through a paper shoji screen and slowly brightens. A thin wisp of steam rises from the rice. Nobody is in the room. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  },
+  {
+    "no": 3,
+    "name": "江戸：野鳥は焼く／鶏は炒る",
+    "slug": "edo_grill_vs_pot",
+    "prompt": "A miniature diorama split into two halves on the same wooden floor. On the left, a small clay charcoal brazier grills a tiny wild bird on a skewer, smoke curling up. On the right, a tiny iron pot simmers on a clay stove, lid ajar, steam puffing out. Between them an old Japanese woodblock-printed book lies open, its pages blank. Warm firelight flickers on the left, pale steam light on the right. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  },
+  {
+    "no": 4,
+    "name": "明治の鳥屋",
+    "slug": "meiji_poultry_shop",
+    "prompt": "A miniature diorama of a small Meiji-era Japanese poultry shop at dusk. Dressed birds hang in a row from a wooden beam above the counter. A tiny shopkeeper in a dark apron stands behind the counter; a tiny customer in a kimono hesitates in front of it and does not step closer. Wooden price tags swing gently, blank. The sky behind the shop deepens from orange to blue. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  },
+  {
+    "no": 5,
+    "name": "675年の禁令（五畜）",
+    "slug": "ban_675",
+    "prompt": "A miniature diorama: a long paper scroll unrolled across a dark lacquered floor. Five small carved wooden animal figures stand in a line on the scroll — an ox, a horse, a dog, a monkey, and a rooster. The camera glides slowly along the line from the ox to the rooster and stops on the rooster. A soft circle of red light grows around the rooster. The scroll is blank, no writing. Candlelight from the upper left, dust motes in the air. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  },
+  {
+    "no": 6,
+    "name": "朝を呼ぶ鶏",
+    "slug": "rooster_dawn",
+    "prompt": "A miniature diorama of terraced rice paddies before dawn, mist lying in the lower fields. A single rooster stands on a wooden fence post in the foreground, its comb bright red. It lifts its head and crows; the mist stirs. Behind the paddies a tiny vermilion shrine gate stands on the hillside. The sky shifts from deep blue to pale gold during the shot. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  },
+  {
+    "no": 7,
+    "name": "平安の宴の鳥焼物",
+    "slug": "heian_banquet",
+    "prompt": "A miniature diorama of a Heian-era banquet setting on a dark polished floor. A vermilion lacquered tray holds a small grilled wild bird, a pheasant, beside two tiny cups. Three more trays recede into the background, each with a different small bird. The camera drifts slowly over the first tray. Steam rises faintly. Oil lamps burn out of frame to the upper left, their light wavering. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  },
+  {
+    "no": 8,
+    "name": "明治の屋台",
+    "slug": "meiji_yatai",
+    "prompt": "A miniature diorama of a narrow Meiji-era Japanese street at night. A small food cart with a cloth curtain stands at the corner; a tiny vendor fans a charcoal grill and smoke pours sideways down the street. Three tiny standing customers crowd around the cart. A gas street lamp casts a pool of pale light; the rest of the street is dark. Moths circle the lamp. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  },
+  {
+    "no": 9,
+    "name": "縄文から弥生へ",
+    "slug": "jomon_yayoi",
+    "prompt": "A miniature diorama of a dark beach at night. A driftwood bonfire burns on the sand in the foreground, embers lifting. Out on the water a small wooden boat with a single square sail moves slowly from right to left, tiny figures aboard. Starlight on the water. The camera holds almost still as the boat crosses. Style: tilt-shift miniature diorama photography, shot on a macro lens, shallow depth of field with a sharp horizontal band across the middle, warm practical lighting from the upper left, slightly oversaturated, visible film grain. Camera: very slow push-in, almost static. No text, no captions, no signage with legible letters, no logos, no modern objects. Ambient sound only, no dialogue, no music."
+  }
+]
